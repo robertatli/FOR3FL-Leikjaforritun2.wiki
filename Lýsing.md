@@ -14,3 +14,7 @@ Leikurinn hefur breyst mikið, og er núna 2.5D rougelite dungeon crawler. Þú 
 
 ### Link á Projects: 
 
+## GDD Documentið, og hvað hefði verið flott að bæta við
+
+Leikurinn breyttist mikið frá því sem GDD var komið með. En við reyndum að halda sömu "core concepts" og lögðum áherslu á það í staðinn. Það sem okkur langaði mest að gera voru öðruvísi enemy attack pattern, og meðal annars einn loka "boss". Það hefði líka verið flott að bæta við sérstök "abilities" fyrir mismunandi leikmenn.
+
