@@ -30,5 +30,6 @@ Retro UI Sounds
 - Klára interactables eins og potions.
 - Gera fleiri enemies.
 - Klára attack-moveset hjá enemies.
-- UI.
+- UI (Minimap).
+
 
