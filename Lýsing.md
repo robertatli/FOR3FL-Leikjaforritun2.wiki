@@ -2,9 +2,9 @@
 
 Leikurinn hefur breyst mikið, og er núna 2.5D rougelite dungeon crawler. Þú spilar stelpu sem reynir að komast út úr dungeon-inu. Leikurinn hefur Random Level Generation og er ekki hægt að fá það sama level aftur. Enemies eru mjög einfaldir, þeir hlaupa að þér og meiða þig, en þeir eru með A* pathfinding reiknirit, sem reynir að finna bestu leiðina til þín. Markmiðið þitt er að reyna að komast að stiganum til að ferðast lengra niður til aðal illmennið. 
 
-### Myndband af leiknum er hér: 
+### Myndband af leiknum er hér: https://youtu.be/hbyjrrFFu4U
 
-### Random Room generation-ið er sýnt hér:
+### Random Room generation-ið er sýnt hér: https://youtu.be/7tGWJR9KZJ0
 
 ## Verkefnaskipting
 
@@ -12,7 +12,7 @@ Leikurinn hefur breyst mikið, og er núna 2.5D rougelite dungeon crawler. Þú 
 - Róbert Atli: Random level generation og Pathfinding AI, Enemy Fight behaviour.
 - Along: Hljóð, Menu, Tutorial og End herbergi, Interactable Objects, Health.
 
-### Link á Projects: 
+### Link á Projects: https://github.com/robertatli/FOR3FL-Leikjaforritun2/projects/2
 
 ## GDD Documentið, og hvað hefði verið flott að bæta við
 
