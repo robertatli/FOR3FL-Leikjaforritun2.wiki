@@ -32,4 +32,8 @@ Retro UI Sounds
 - Klára attack-moveset hjá enemies.
 - UI (Minimap).
 
+## Scripts:
 
+Við erum með of mikið af file-um til þess að geta sett þetta inn á Github, þannig að við settum inn scripts og eitthvað aukaatriði.
+
+Linkur á scripts: https://github.com/robertatli/FOR3FL-Leikjaforritun2/tree/master/Scripts
